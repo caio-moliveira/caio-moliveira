@@ -1,8 +1,7 @@
-<h1 align="center">Hi 👋, I'm Caio Oliveira</h1>
-<h3 align="center">Senior AI Engineer · Data Engineering Instructor · AI Systems Builder</h3>
+<h1 align="center">Caio Oliveira</h1>
 
 <p align="center">
-I design and ship production AI systems that transform complex documents and data into reliable decisions.
+<b>AI Engineer</b> — I build production AI systems that read, reason over, and act on documents at scale.
 </p>
 
 <p align="center">
@@ -14,100 +13,23 @@ I design and ship production AI systems that transform complex documents and dat
   </a>
 </p>
 
----
+## What I do
 
-## 🧭 Executive Profile
+- Ship **AI auditing agents** that process **~1M documents/year** in the Brazilian public sector — the first complete annual processing in the institution's history
+- Built a **production legal AI assistant** combining RAG, OCR, and memory-enabled agents (LangChain · LangGraph · LlamaIndex)
+- Teach **AI engineering** — workshops and bootcamps on RAG design, agents, and LLM systems at [Jornada de Dados](https://suajornadadedados.com.br/)
 
-AI Engineer focused on **LLM systems, autonomous agents, and data-intensive AI platforms**. I work across the full lifecycle: architecture, retrieval engineering, orchestration, observability, and production deployment.
+## Featured projects
 
-My specialization is building **high-impact AI solutions in regulated and document-heavy environments**, combining:
-- **RAG architectures** (retrieval quality, chunking strategy, embeddings, vector search)
-- **Agentic workflows** (tool use, memory, stateful orchestration)
-- **Data/ML engineering foundations** (pipelines, reliability, performance, governance)
+| | |
+|---|---|
+| **[workshop-ai-agent](https://github.com/caio-moliveira/workshop-ai-agent)** ⭐ 95<br>Hands-on workshop: build AI agents with tools, orchestration, and real-world workflows | **[ai-engineer-roadmap](https://github.com/caio-moliveira/ai-engineer-roadmap)** ⭐ 37<br>A structured path from fundamentals to production AI architecture |
+| **[rag-project](https://github.com/caio-moliveira/rag-project)** ⭐ 19<br>End-to-end RAG pipeline with LangChain, LangGraph, Qdrant, and Langfuse | **[workshop-agent-harness](https://github.com/caio-moliveira/workshop-agent-harness)** ⭐ 19<br>Agent orchestration workshop — harnesses, evaluation, and control loops |
 
----
+## Stack
 
-## 💼 Professional Experience
-
-### **Senior AI Engineer** · Tribunal de Contas do Estado de Minas Gerais (TCEMG)
-**Jul 2025 – Present**
-
-- Leading the implementation of AI initiatives across public-sector business areas, including the institution’s first large-scale AI programs.
-- Co-developed an intelligent legal/administrative assistant with **LangChain, LangGraph, and LlamaIndex**, integrating **RAG, OCR, and memory-enabled agents**.
-- Built AI auditing agents that analyze approximately **1M documents per year**, enabling complete annual processing for the first time in the institution’s history.
-
-### **Technical Monitor & Instructor (Data Engineering / AI Engineering)** · Jornada de Dados
-**Feb 2025 – Present**
-
-- Delivering advanced workshops and bootcamps covering **RAG design**, **Transformer foundations**, and **LLM implementation** for business use cases.
-- Producing technical content and mentoring engineers through practical projects in **semantic search**, **vector databases**, and **intelligent data workflows**.
-
----
-
-## 🚀 Featured Repositories
-
-- **[ai-engineer-roadmap](https://github.com/caio-moliveira/ai-engineer-roadmap)**
-  Structured learning path for AI Engineers, from fundamentals to production architecture.
-
-- **[workshop-ai-agent](https://github.com/caio-moliveira/workshop-ai-agent)**
-  Practical workshop repository focused on building AI agents with orchestration, tools, and real-world workflows.
-
-- **[rag-project](https://github.com/caio-moliveira/rag-project)**
-  End-to-end RAG pipeline using **LangChain, LangGraph, Qdrant, and Langfuse** with a production-oriented architecture.
-
----
-
-## 🧠 Core AI Engineering Skills
-
-### LLM & Agent Systems
-- Retrieval-Augmented Generation (RAG) architecture and optimization
-- Agent design with tool calling, memory, and multi-step reasoning flows
-- Prompt/system design for robustness, consistency, and safety
-
-### Retrieval & Knowledge Infrastructure
-- Chunking strategy design (semantic, fixed, and hybrid)
-- Embedding model evaluation and retrieval quality tuning
-- Vector search pipelines with hybrid retrieval and reranking patterns
-
-### Data & Platform Engineering for AI
-- ETL/ELT for AI-ready datasets (batch and near real-time)
-- API-first backend services for AI products
-- Monitoring and evaluation for LLM applications (latency, quality, traceability)
-
-### Production & Scale
-- Deployment patterns for cloud-native AI systems
-- Cost/performance tradeoff analysis for model and infrastructure choices
-- Reliability and observability in mission-critical AI workflows
-
----
-
-## 🛠️ Technology Stack
-
-### AI / LLM Ecosystem
-`LangChain` · `LangGraph` · `LlamaIndex` · `OpenAI API` · `Qdrant` · `Langfuse`
-
-### Backend & Services
-`Python` · `FastAPI` · `Pydantic` · `Uvicorn`
-
-### Data Engineering
-`Pandas` · `NumPy` · `dbt` · `Apache Airflow`
-
-### Databases & Storage
-`PostgreSQL` · `MongoDB` · `Redis` · `Snowflake`
-
-### Cloud & DevOps
-`AWS` · `GCP` · `Azure` · `Docker` · `Git` · `Linux`
-
----
-
-## 🎯 Current Focus
-
-- Advancing **agentic AI systems** for large-scale document intelligence in the public sector
-- Mentoring engineers to move from data foundations into **production AI engineering**
-- Building reusable patterns for **trustworthy, observable, and scalable** LLM applications
-
----
+`Python` · `LangChain` · `LangGraph` · `LlamaIndex` · `Qdrant` · `Langfuse` · `FastAPI` · `PostgreSQL` · `Airflow` · `Docker` · `AWS`
 
 <p align="center">
-Open to collaborations on AI Engineering, RAG platforms, and agent-based automation systems.
+Open to collaboration on AI engineering, RAG platforms, and agent-based automation.
 </p>
